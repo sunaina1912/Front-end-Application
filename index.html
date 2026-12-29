@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="logo">🍽️ Foodie Express</div>
+        <div class="location">
+          <span>Deliver to: <strong>Bengaluru, 560076</strong> </span>
+        </div>
+        <div class="search-container">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search Restaurants, cuisines or dishes ..."
+          />
+        </div>
+        <div class="user-actions">
+          <p class="cart-icon" id="cart-button">
+            🛒
+            <span id="cart" class="cart-count">0</span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero">
+      <div class="hero-container">
+        <h1>Delicious Food Delivered Fast</h1>
+        <p>
+          Order from your favourite restaurants and get fresh food delivered to
+          your doorstep
+        </p>
+        <a href="#restaurants" class="cta-button">Order Now</a>
+      </div>
+    </section>
+
+    <!-- categories section -->
+    <section class="categories">
+      <div class="container">
+        <h2 class="section-title">Popular Categories</h2>
+        <div class="container-grid">
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://images.pexels.com/photos/31587831/pexels-photo-31587831.jpeg"
+                alt=""
+              />
+            </div>
+            <h3>Pizza</h3>
+            <p>Delicious Pizzas from top restaurants</p>
+          </div>
+
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://images.pexels.com/photos/9207184/pexels-photo-9207184.jpeg"
+                alt=""
+              />
+            </div>
+            <h3>Burger</h3>
+            <p>Juicy Burgers and Sandwiches</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://images.pexels.com/photos/28467237/pexels-photo-28467237.jpeg"
+                alt=""
+              />
+            </div>
+            <h3>Healthy</h3>
+            <p>Fresh Salads and Healthy Options</p>
+          </div>
+          <div class="category-card">
+            <div class="category-icon">
+              <img
+                src="https://images.pexels.com/photos/14766281/pexels-photo-14766281.jpeg"
+                alt=""
+              />
+            </div>
+            <h3>Deserts</h3>
+            <p>Sweet Treats and Deserts</p>
+          </div>
+          <!-- <div class="category-card">
+            <div class="category-icon"><img src="" alt="" /></div>
+            <h3>Beverages</h3>
+            <p>Tea, Coffee and Refreshing drinks</p>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- restaurants section -->
+
+    <section class="restaurants" id="restaurants">
+      <div class="container">
+        <h2 class="section-title">Top Restaurants Near You</h2>
+
+        <div class="restaurants-grid">
+          <!-- first card -->
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.pexels.com/photos/31587831/pexels-photo-31587831.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="restaurant-info">
+              <div class="restaurant-name">Tony's Pizzeria</div>
+              <div class="restaurant-cuisine">Italian, Fast Food, Pizza</div>
+
+              <div class="restaurant-details">
+                <div class="rating">⭐ 4.3</div>
+                <div class="delivery-time">25-30 mins</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- second card -->
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.pexels.com/photos/9207184/pexels-photo-9207184.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="restaurant-info">
+              <div class="restaurant-name">Burgers Palace</div>
+              <div class="restaurant-cuisine">American Burger, Fast Food</div>
+
+              <div class="restaurant-details">
+                <div class="rating">⭐ 4.1</div>
+                <div class="delivery-time">20-30 mins</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- third card -->
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.pexels.com/photos/29792753/pexels-photo-29792753.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="restaurant-info">
+              <div class="restaurant-name">Dragon Wok</div>
+              <div class="restaurant-cuisine">Chinese , Asian Noodles</div>
+
+              <div class="restaurant-details">
+                <div class="rating">⭐ 4.5</div>
+                <div class="delivery-time">30-35 mins</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- fourth card -->
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.pexels.com/photos/28467237/pexels-photo-28467237.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="restaurant-info">
+              <div class="restaurant-name">Green Garden</div>
+              <div class="restaurant-cuisine">Healthy Salads/veigan</div>
+
+              <div class="restaurant-details">
+                <div class="rating">⭐ 4.0</div>
+                <div class="delivery-time">25-30 mins</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- fifth card -->
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.pexels.com/photos/33614207/pexels-photo-33614207.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="restaurant-info">
+              <div class="restaurant-name">Taco Fiesta</div>
+              <div class="restaurant-cuisine">Spicy Mexican Tacos</div>
+
+              <div class="restaurant-details">
+                <div class="rating">⭐ 4.3</div>
+                <div class="delivery-time">25-30 mins</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- sixth card -->
+
+          <div class="restaurant-card">
+            <div class="restaurant-image">
+              <img
+                src="https://images.pexels.com/photos/10810650/pexels-photo-10810650.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="restaurant-info">
+              <div class="restaurant-name">Spice Route</div>
+              <div class="restaurant-cuisine">Indian Curry, Spicy, Parotha</div>
+
+              <div class="restaurant-details">
+                <div class="rating">⭐ 4.2</div>
+                <div class="delivery-time">15-20 mins</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu">
+      <div class="container">
+        <h2 class="section-title">Popular Dishes</h2>
+        <div class="menu-grid">
+          <!-- first item -->
+          <div class="menu-item">
+            <div class="menu-image">
+              <img
+                src="https://images.pexels.com/photos/27793841/pexels-photo-27793841.jpeg"
+                alt=""
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-name">Margherita Pizza</div>
+              <div class="menu-description">
+                Fresh tomatoes, mozzarella, basil, and crispy crust.
+              </div>
+              <div class="menu-footer">
+                <div class="menu-price">Rs. 149</div>
+                <button
+                  class="add-button"
+                  data-name="Margherita Pizza"
+                  data-price="149"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- secont-item -->
+          <div class="menu-item">
+            <div class="menu-image">
+              <img
+                src="https://images.pexels.com/photos/34407517/pexels-photo-34407517.jpeg"
+                alt="Cheeseburger"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-name">Cheeseburger</div>
+              <div class="menu-description">
+                Juicy beef patty with cheese, lettuce, tomato, and onion.
+              </div>
+              <div class="menu-footer">
+                <div class="menu-price">Rs.129</div>
+                <button
+                  class="add-button"
+                  data-name="Cheeseburger"
+                  data-price="129"
+                  type="button"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- third-item -->
+
+          <div class="menu-item">
+            <div class="menu-image">
+              <img
+                src="https://images.pexels.com/photos/13065215/pexels-photo-13065215.jpeg"
+                alt="Chicken Noodles"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-name">Chicken Noodles</div>
+              <div class="menu-description">
+                Rich broth with tender chicken, noodles, and fresh vegetables.
+              </div>
+              <div class="menu-footer">
+                <div class="menu-price">Rs.139</div>
+                <button
+                  class="add-button"
+                  data-name="Chicken Noodles"
+                  data-price="139"
+                  type="button"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- fourth-item -->
+          <div class="menu-item">
+            <div class="menu-image">
+              <img
+                src="https://images.pexels.com/photos/31789442/pexels-photo-31789442.jpeg"
+                alt="Veg Salad"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-name">Veg Salad</div>
+              <div class="menu-description">
+                Fresh romaine lettuce, parmesan, croutons, and Caesar dressing.
+              </div>
+              <div class="menu-footer">
+                <div class="menu-price">Rs.99</div>
+                <button
+                  class="add-button"
+                  data-name="Veg Salad"
+                  data-price="99"
+                  type="button"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- fifth-item -->
+          <div class="menu-item">
+            <div class="menu-image">
+              <img
+                src="https://images.pexels.com/photos/8448322/pexels-photo-8448322.jpeg"
+                alt="Fish Tacos"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-name">Fish Tacos</div>
+              <div class="menu-description">
+                Grilled fish with cabbage slaw, pico de gallo, and lime crema.
+              </div>
+              <div class="menu-footer">
+                <div class="menu-price">Rs.119</div>
+                <button
+                  class="add-button"
+                  data-name="Fish Tacos"
+                  data-price="119"
+                  type="button"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- sixth-item -->
+          <div class="menu-item">
+            <div class="menu-image">
+              <img
+                src="https://images.pexels.com/photos/18698264/pexels-photo-18698264.jpeg"
+                alt="Butter Chicken"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-name">Mandi</div>
+              <div class="menu-description">
+                Creamy tomato curry with tender chicken served with basmati
+                rice.
+              </div>
+              <div class="menu-footer">
+                <div class="menu-price">Rs.159</div>
+                <button
+                  class="add-button"
+                  data-name="Mandi"
+                  data-price="159"
+                  type="button"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers">
+      <div class="container">
+        <h2 class="section-title">Special Offers</h2>
+        <div class="offers-grid">
+          <!-- First card -->
+          <div class="offer-card">
+            <div class="offer-title">50% OFF</div>
+            <div class="offer-desrciption">On your first order</div>
+            <div class="offer-code">Use: WELCOME50</div>
+          </div>
+
+          <!-- second-card -->
+          <div class="offer-card">
+            <div class="offer-title">Free Delivery</div>
+            <div class="offer-desrciption">On your orders above Rs.25</div>
+            <div class="offer-code">Use: FREEDEL</div>
+          </div>
+
+          <!-- third card -->
+
+          <div class="offer-card">
+            <div class="offer-title">Buy 1 Get 1</div>
+            <div class="offer-desrciption">on selected pizzas</div>
+            <div class="offer-code">Use: BOGO</div>
+          </div>
+
+          <!-- fourth-card -->
+          <div class="offer-card">
+            <div class="offer-title">20% OFF</div>
+            <div class="offer-desrciption">On weekend orders</div>
+            <div class="offer-code">Use: WEEKEND20</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- first section -->
+          <div class="footer-section">
+            <h3>FoodieExpress</h3>
+            <p>
+              Your favourite food delivery app bringing delicious meals right to
+              your doorstep.
+            </p>
+          </div>
+
+          <!-- second section -->
+
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#restaurants">Restaurants</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#offers">Offers</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- third-section -->
+          <div class="footer-section">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="#">Refund Policy</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- fourth section -->
+          <div class="footer-section">
+            <h3>Contact-Info</h3>
+            <p>Contact-Info</p>
+            <p>📞 1-800-FOODIE</p>
+            <p>✉️ support@foodieexpress.com</p>
+            <p>📍 123 Food Street, Banglore</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 FoodieExpress. All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+    <div class="cart-panel" id="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="close-cart">✖</button>
+      </div>
+      <p id="cart-message">Your cart is empty</p>
+      <div id="cart-items"></div>
+      <div class="bill">
+        <p>Item Total Rs: <span id="total-price">0</span></p>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
